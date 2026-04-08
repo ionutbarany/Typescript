@@ -1,0 +1,17 @@
+{
+  "name": "modulo-2",
+  "version": "1.0.0",
+  "description": "Laboratorio práctico 2: Arquitectura de acceso a datos",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "build": "tsc"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.2"
+  }
+}
